@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Медполка</string>
+    <string name="screen_kits_title">Аптечки</string>
+    <string name="tab_kits">Аптечки</string>
+    <string name="tab_medicines">Препараты</string>
+    <string name="empty_kits_text">Нажмите +, чтобы добавить\nпервую аптечку</string>
+    <string name="nav_kits">Аптечки</string>
+    <string name="nav_shopping_list">Список покупок</string>
+    <string name="nav_documents">Документы</string>
+    <string name="add_kit">Добавить аптечку</string>
+    <string name="settings">Настройки</string>
+    <string name="kit_count">Всего препаратов: 0</string>
+    <string name="kit_expiring">Заканчивается срок годности: 0</string>
+    <string name="default_kit_name">Семейная</string>
+    <string name="add_kit_title">Добавление\nаптечки</string>
+    <string name="add_med_title">Добавление\nпрепарата</string>
+    <string name="kit_name_hint">Название:</string>
+    <string name="kit_location_hint">Где находится:</string>
+    <string name="save_kit">Добавить аптечку</string>
+    <string name="back">Назад</string>
+    <string name="add_photo">Добавить фото</string>
+    <string name="notes">Заметки:</string>
+    <string name="active_substance">Действующее вещество:</string>
+    <string name="expiration_date">Срок годности:</string>
+    <string name="quantity">Количество:</string>
+    <string name="unit">Единица:</string>
+    <string name="medicine_type">Тип</string>
+    <string name="usage">Применение</string>
+    <string name="storage_conditions">Условия хранения</string>
+    <string name="intake_method">Способ приёма</string>
+    <string name="prescription">Отпуск</string>
+    <string name="save_medicine">Добавить препарат</string>
+    <string name="custom_tag">+Свой тег</string>
+
+
+</resources>

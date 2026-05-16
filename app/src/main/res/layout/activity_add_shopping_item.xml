@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light"
+    android:padding="24dp">
+
+    <ImageButton
+        android:id="@+id/backButton"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:background="@drawable/bg_fab"
+        android:contentDescription="@string/back"
+        android:src="@drawable/white_arrow"
+        app:tint="@color/light"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="18dp"
+        android:fontFamily="@font/inter_bold"
+        android:text="Добавление\nпокупки"
+        android:textColor="@color/dark"
+        android:textSize="38sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/backButton"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/backButton" />
+
+    <EditText
+        android:id="@+id/shoppingNameEditText"
+        android:layout_width="0dp"
+        android:layout_height="58dp"
+        android:layout_marginTop="48dp"
+        android:background="@drawable/bg_input"
+        android:fontFamily="@font/inter_regular"
+        android:hint="Название:"
+        android:inputType="textCapSentences"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:textColor="@color/dark"
+        android:textColorHint="@color/dark"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/titleText"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/quantityRow"
+        android:layout_width="0dp"
+        android:layout_height="58dp"
+        android:layout_marginTop="12dp"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/shoppingNameEditText"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <EditText
+            android:id="@+id/shoppingQuantityEditText"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/bg_input"
+            android:fontFamily="@font/inter_regular"
+            android:hint="Количество:"
+            android:inputType="numberDecimal"
+            android:paddingStart="20dp"
+            android:paddingEnd="16dp"
+            android:textColor="@color/dark"
+            android:textColorHint="@color/dark"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/shoppingUnitText"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_input"
+            android:drawableEnd="@drawable/ic_arrow_down"
+            android:fontFamily="@font/inter_regular"
+            android:gravity="center_vertical"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:text="Единица:"
+            android:textColor="@color/dark"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/saveShoppingButton"
+        android:layout_width="0dp"
+        android:layout_height="58dp"
+        android:layout_marginBottom="32dp"
+        android:fontFamily="@font/inter_regular"
+        android:text="Добавить в список"
+        android:textAllCaps="false"
+        android:textColor="@color/dark"
+        android:textSize="20sp"
+        app:backgroundTint="@color/super_light_turquoise"
+        app:cornerRadius="24dp"
+        app:strokeColor="@color/dark"
+        app:strokeWidth="1dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

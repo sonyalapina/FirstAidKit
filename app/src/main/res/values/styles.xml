@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="TagSectionTitle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">40dp</item>
+        <item name="android:layout_marginStart">20dp</item>
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textColor">@color/dark</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+
+    <style name="TagChipGroup">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">14dp</item>
+    </style>
+
+    <style name="AppChip" parent="Widget.Material3.Chip.Filter">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">16sp</item>
+        <item name="chipMinHeight">48dp</item>
+        <item name="chipCornerRadius">24dp</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipStrokeColor">@color/dark</item>
+        <item name="chipBackgroundColor">@color/chip_background_selector</item>
+        <item name="android:textColor">@color/dark</item>
+        <item name="checkedIconVisible">false</item>
+    </style>
+
+    <style name="AddChip" parent="Widget.Material3.Chip.Assist">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">16sp</item>
+        <item name="chipMinHeight">48dp</item>
+        <item name="chipCornerRadius">24dp</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipStrokeColor">@color/dark</item>
+        <item name="chipBackgroundColor">@color/light_gray</item>
+        <item name="android:textColor">@color/dark</item>
+    </style>
+
+</resources>

@@ -1,0 +1,493 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:paddingTop="40dp"
+        android:paddingBottom="48dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/backButton"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/bg_fab"
+                android:contentDescription="@string/back"
+                android:src="@drawable/white_arrow"
+                app:tint="@color/light" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:fontFamily="@font/inter_bold"
+                android:text="@string/add_med_title"
+                android:textColor="@color/dark"
+                android:textSize="38sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/addPhotoButton"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="32dp"
+            android:fontFamily="@font/inter_regular"
+            android:text="@string/add_photo"
+            android:textAllCaps="false"
+            android:textColor="@color/dark"
+            android:textSize="20sp"
+            app:backgroundTint="@color/super_light_turquoise"
+            app:cornerRadius="24dp"
+            app:strokeColor="@color/dark"
+            app:strokeWidth="1dp" />
+
+        <EditText
+            android:id="@+id/nameEditText"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_input"
+            android:fontFamily="@font/inter_regular"
+            android:hint="@string/kit_name_hint"
+            android:inputType="textCapSentences"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:textColor="@color/dark"
+            android:textColorHint="@color/dark"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/substanceEditText"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_input"
+            android:fontFamily="@font/inter_regular"
+            android:hint="@string/active_substance"
+            android:inputType="textCapSentences"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:textColor="@color/dark"
+            android:textColorHint="@color/dark"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/notesEditText"
+            android:layout_width="match_parent"
+            android:layout_height="118dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_input"
+            android:fontFamily="@font/inter_regular"
+            android:gravity="top"
+            android:hint="@string/notes"
+            android:inputType="textMultiLine"
+            android:paddingStart="20dp"
+            android:paddingTop="16dp"
+            android:paddingEnd="20dp"
+            android:textColor="@color/dark"
+            android:textColorHint="@color/dark"
+            android:textSize="16sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/quantityEditText"
+                android:layout_width="0dp"
+                android:layout_height="58dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_input"
+                android:fontFamily="@font/inter_regular"
+                android:hint="@string/quantity"
+                android:inputType="numberDecimal"
+                android:paddingStart="20dp"
+                android:paddingEnd="16dp"
+                android:textColor="@color/dark"
+                android:textColorHint="@color/dark"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/unitText"
+                android:layout_width="0dp"
+                android:layout_height="58dp"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_input"
+                android:drawableEnd="@drawable/ic_arrow_down"
+                android:fontFamily="@font/inter_regular"
+                android:gravity="center_vertical"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:text="@string/unit"
+                android:textColor="@color/dark"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:fontFamily="@font/inter_medium"
+            android:text="У всех единиц один срок годности?"
+            android:textColor="@color/dark"
+            android:textSize="16sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/sameExpirationYesButton"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                app:cardBackgroundColor="@color/super_light_turquoise"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/dark"
+                app:strokeWidth="1dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:fontFamily="@font/inter_regular"
+                    android:gravity="center"
+                    android:text="Да"
+                    android:textColor="@color/dark"
+                    android:textSize="16sp" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/sameExpirationNoButton"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                app:cardBackgroundColor="@android:color/transparent"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/dark"
+                app:strokeWidth="1dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:fontFamily="@font/inter_regular"
+                    android:gravity="center"
+                    android:text="Нет"
+                    android:textColor="@color/dark"
+                    android:textSize="16sp" />
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/expirationEditText"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_input"
+            android:drawableEnd="@drawable/gray_calendar"
+            android:fontFamily="@font/inter_regular"
+            android:hint="@string/expiration_date"
+            android:inputType="date"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:textColor="@color/dark"
+            android:textColorHint="@color/dark"
+            android:textSize="16sp" />
+
+        <LinearLayout
+            android:id="@+id/multipleExpirationContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:id="@+id/dynamicExpirationContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <EditText
+                    android:id="@+id/expirationUnit1EditText"
+                    android:layout_width="match_parent"
+                    android:layout_height="58dp"
+                    android:background="@drawable/bg_input"
+                    android:drawableEnd="@drawable/gray_calendar"
+                    android:fontFamily="@font/inter_regular"
+                    android:hint="Срок для 1 единицы:"
+                    android:inputType="date"
+                    android:paddingStart="20dp"
+                    android:paddingEnd="20dp"
+                    android:textColor="@color/dark"
+                    android:textColorHint="@color/dark"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/addExpirationButton"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="10dp"
+                android:text="+ Добавить срок"
+                android:textAllCaps="false"
+                android:textColor="@color/dark"
+                android:textSize="16sp"
+                app:backgroundTint="@android:color/transparent"
+                app:cornerRadius="22dp"
+                app:strokeColor="@color/dark"
+                app:strokeWidth="1dp" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/TagSectionTitle"
+            android:text="@string/medicine_type" />
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/tagsChipGroup"
+            style="@style/TagChipGroup"
+            app:singleSelection="true">
+
+            <com.google.android.material.chip.Chip style="@style/AppChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Таблетки" />
+            <com.google.android.material.chip.Chip style="@style/AppChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Капсулы" android:checked="true" />
+            <com.google.android.material.chip.Chip style="@style/AppChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Сироп" />
+            <com.google.android.material.chip.Chip style="@style/AppChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Спрей" />
+            <com.google.android.material.chip.Chip style="@style/AppChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Капли" />
+            <com.google.android.material.chip.Chip style="@style/AppChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Мазь" />
+            <com.google.android.material.chip.Chip style="@style/AppChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Гель" />
+            <com.google.android.material.chip.Chip style="@style/AppChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Порошок" />
+            <com.google.android.material.chip.Chip style="@style/AppChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ампулы" />
+            <com.google.android.material.chip.Chip style="@style/AppChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Свечи" />
+            <com.google.android.material.chip.Chip style="@style/AppChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Раствор" />
+            <com.google.android.material.chip.Chip style="@style/AddChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/custom_tag" />
+        </com.google.android.material.chip.ChipGroup>
+
+        <TextView
+            style="@style/TagSectionTitle"
+            android:text="@string/usage" />
+
+        <com.google.android.material.chip.ChipGroup
+            style="@style/TagChipGroup">
+
+            <com.google.android.material.chip.Chip
+                style="@style/AppChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Обезболивающее" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/AppChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="От кашля" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/AppChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Для горла" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/AppChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Жаропонижающее" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/AppChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="От аллергии" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/AppChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="От простуды" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/AppChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Противовоспалительное" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/AppChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Для носа"
+                android:checked="true" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/AppChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Для желудка" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/AppChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Антибиотик" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/AppChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Успокоительное" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/AppChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Витамины" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/AddChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/custom_tag" />
+
+        </com.google.android.material.chip.ChipGroup>
+
+        <TextView
+            style="@style/TagSectionTitle"
+            android:text="@string/storage_conditions" />
+
+        <com.google.android.material.chip.ChipGroup
+            style="@style/TagChipGroup">
+
+            <com.google.android.material.chip.Chip
+                style="@style/AppChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Комнатная температура" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/AppChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Беречь от света"
+                android:checked="true" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/AppChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Хранить в холодильнике" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/AddChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/custom_tag" />
+
+        </com.google.android.material.chip.ChipGroup>
+
+        <TextView
+            style="@style/TagSectionTitle"
+            android:text="@string/intake_method" />
+
+        <com.google.android.material.chip.ChipGroup
+            style="@style/TagChipGroup">
+
+            <com.google.android.material.chip.Chip
+                style="@style/AppChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Внутрь" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/AppChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Наружно"
+                android:checked="true" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/AppChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ингаляция" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/AppChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Инъекция" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/AddChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/custom_tag" />
+
+        </com.google.android.material.chip.ChipGroup>
+
+        <TextView
+            style="@style/TagSectionTitle"
+            android:text="@string/prescription" />
+
+        <com.google.android.material.chip.ChipGroup
+            style="@style/TagChipGroup"
+            app:singleSelection="true">
+
+            <com.google.android.material.chip.Chip
+                style="@style/AppChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="По рецепту" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/AppChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Без рецепта"
+                android:checked="true" />
+
+        </com.google.android.material.chip.ChipGroup>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/saveMedicineButton"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="36dp"
+            android:fontFamily="@font/inter_regular"
+            android:text="@string/save_medicine"
+            android:textAllCaps="false"
+            android:textColor="@color/dark"
+            android:textSize="20sp"
+            app:backgroundTint="@color/super_light_turquoise"
+            app:cornerRadius="24dp"
+            app:strokeColor="@color/dark"
+            app:strokeWidth="1dp" />
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

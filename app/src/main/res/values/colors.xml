@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gray">#6B7280</color>
+    <color name="light_gray">#D9DCE2</color>
+    <color name="super_light_turquoise">#D3EAEC</color>
+    <color name="light_turquoise">#4CB8B6</color>
+    <color name="turquoise">#379A98</color>
+    <color name="light">#F5F7FA</color>
+    <color name="dark">#1F2937</color>
+    <color name="green">#A6DAB9</color>
+    <color name="red">#EFB0B1</color>
+    <color name="yellow">#F3D7A1</color>
+    <color name="medicine_green">#B8D6C2</color>
+    <color name="medicine_yellow">#E7D8B5</color>
+    <color name="medicine_red">#E7B5B5</color>
+</resources>

@@ -1,0 +1,11 @@
+<resources>
+    <dimen name="screen_padding">24dp</dimen>
+    <dimen name="corner_large">28dp</dimen>
+    <dimen name="corner_button">24dp</dimen>
+    <dimen name="title_size">36sp</dimen>
+    <dimen name="body_size">18sp</dimen>
+    <dimen name="nav_text_size">12sp</dimen>
+    <dimen name="tab_height">48dp</dimen>
+    <dimen name="fab_size">72dp</dimen>
+    <dimen name="bottom_nav_height">74dp</dimen>
+</resources>
